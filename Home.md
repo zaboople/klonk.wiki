@@ -3,7 +3,7 @@ Klonk is a homemade text editor I made for my own enjoyment (and not really anyo
 * Supports SSH/SFTP file transfer protocols via JSCH. This is tricky/quirky stuff but it's pretty darned secure & safe. Supports private/public key authentication for extra convenience
 * Flexible auto-indent (tabs, spaces)
 * Pretty good find/replace with regex support
-* Well-documented keyboard shortcuts instead of whispered by the chosen few
+* Well-documented keyboard shortcuts instead of _whispered by the chosen few_
 * Simplicity. It's java so it theoretically works anywhere. OK it also uses more memory than it should.
 * Supports compile to a MS Windows executable because everybody loves Windows. Okay nobody loves Windows but it's handy for those who tolerate it.
 
